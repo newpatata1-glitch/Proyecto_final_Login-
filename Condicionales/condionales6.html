@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Comprobación de edad</title>
+<script>
+// Función que calcula el mensaje según la edad
+function calcula(valor) {
+  const numero = Number(valor);
+
+  // Condicional que cubre todas las edades
+  const resultado = (numero >= 18 && numero <= 65) ? 'Mayor de edad'
+                  : (numero > 65) ? 'Mayor de 65'
+                  : 'Menor de edad';
+
+  return resultado;
+}
+
+// Función que se ejecuta al pulsar el botón
+function inicio(dato) {
+  const mensaje = calcula(dato);
+  salida.innerHTML += (`</br>El resultado es ${mensaje} `);
+}
+</script>
+</head>
+<body>
+<h1>Verificación de edad</h1>
+<form name="formulario_edad">
+  Introduce edad: <input type="text" name="entrada" />
+  <input type="button" value="comprueba" onclick="inicio(entrada.value)" />
+</form>
+<div id="salida"></div>
+</body>
+</html>

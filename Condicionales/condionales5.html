@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Comprobación de azúcar</title>
+<script>
+// Función que calcula si la cantidad de azúcar es adecuada
+function calcula(valor) {
+  // Convertimos el valor a número
+  const numero = Number(valor);
+
+  // Punto de interrupción recomendado: esta línea
+  // Aquí puedes hacer seguimiento de las variables 'valor', 'numero' y 'resultado'
+  const resultado = (numero > 25) ? 'Cantidad diaria no adecuada' : 'Cantidad correcta';
+
+  return resultado;
+}
+
+// Función que se ejecuta al pulsar el botón
+function inicio(dato) {
+  const mensaje = calcula(dato);
+  // Mostramos el resultado en el div 'salida'
+  salida.innerHTML += (`</br>El resultado es ${mensaje} `);
+}
+</script>
+</head>
+<body>
+<h1>Comprobación de gramos de azúcar</h1>
+<form name="formulario_alimentos">
+  Introduce gramos de azúcar: <input type="text" name="entrada" />
+  <input type="button" value="comprueba" onclick="inicio(entrada.value)" />
+</form>
+<div id="salida"></div>
+
+<!-- Instrucciones de depuración -->
+<p><b>Para depurar:</b></p>
+<ul>
+<li>Abre este archivo en VSCode.</li>
+<li>Haz clic en el margen izquierdo de la línea que contiene <code>const resultado = ...</code> para añadir un punto de interrupción.</li>
+<li>Inicia la depuración (F5) y escribe un valor en el formulario.</li>
+<li>En la ventana "Variables" del depurador puedes seguir los valores de <code>valor</code>, <code>numero</code> y <code>resultado</code>.</li>
+</ul>
+</body>
+</html>

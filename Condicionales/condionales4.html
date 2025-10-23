@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<title>Suma y Resta</title>
+<script>
+// Función para sumar dos números
+function sumar(a, b) {
+  return a + b;
+}
+
+// Función para restar dos números
+function restar(a, b) {
+  return a - b;
+}
+
+// Función de inicio que muestra la suma y la resta en la página
+function inicio(x, y) {
+  const resultadoSuma = sumar(x, y);
+  const resultadoResta = restar(x, y);
+  salida.innerHTML += (`</br>Suma: ${resultadoSuma}, Resta: ${resultadoResta}`);
+}
+</script>
+</head>
+<body>
+<input type="button" value="Pulsa aquí" onclick="inicio(2,3)" />
+<div id="salida"></div>
+</body>
+</html>

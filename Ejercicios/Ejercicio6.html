@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Datos en Formularios</title>
+    <script>
+        function saludo(nombre) {
+            document.writeln(`Hola, bon dia ${nombre}`);
+            document.writeln(`<br>Permitida entrada para ${nombre}`);
+        }
+    </script>
+</head>
+<body>
+    <form name="formu_datos">
+        Escribe tu nombre: <input type="text" name="entrada"/>
+        <input type="button" value="Pulsa aquí" onclick="saludo(entrada.value)" />
+    </form>
+</body>
+</html>

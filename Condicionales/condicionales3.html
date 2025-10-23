@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<title>Funciones con operador condicional ternario</title>
+<script>
+// Función que devuelve si la persona es menor o mayor de edad
+const permiso = (edad) => (edad < 18) ? "Menor de edad" : "Mayor de edad";
+
+// Función que muestra un mensaje en pantalla usando alert
+const pantalla = (valor) => alert(valor);
+
+// Función que obtiene la edad del usuario y muestra el resultado
+const obtenerEdad = () => {
+  const respuesta = prompt("¿Cuántos años tienes?");
+  const edad = parseInt(respuesta);
+  if (isNaN(edad)) { // Comprobación de que el usuario introdujo un número
+    alert("Por favor, introduce un número válido");
+    return;
+  }
+  const mensaje = permiso(edad);
+  pantalla(mensaje);
+};
+
+// Ejecutamos la función al cargar la página
+obtenerEdad();
+</script>
+</head>
+<body>
+<h1>Verificación de Edad</h1>
+<p>Al cargar la página se pedirá tu edad y se mostrará si eres menor o mayor de edad.</p>
+</body>
+</html>

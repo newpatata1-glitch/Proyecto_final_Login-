@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bienvenida Personalizada</title>
+    <script>
+        function mostrarMensaje() {
+            const edad = document.getElementById("edad").value;
+            const ciudad = document.getElementById("ciudad").value;
+            document.writeln(`Bienvenido, ${edad} años, residente en ${ciudad}`);
+        }
+    </script>
+</head>
+<body>
+    <h2>Introduce tus datos:</h2>
+    <form>
+        Edad: <input type="number" id="edad" name="edad"/><br><br>
+        Ciudad: <input type="text" id="ciudad" name="ciudad"/><br><br>
+        <input type="button" value="Enviar" onclick="mostrarMensaje()"/>
+    </form>
+</body>
+</html>
